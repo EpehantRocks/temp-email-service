@@ -1,0 +1,14 @@
+{
+  "name": "temp-emails",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "npm run -w backend dev & npm run -w frontend dev",
+    "build": "npm -w frontend run build",
+    "start:backend": "npm -w backend run start",
+    "lint": ""
+  }
+}
